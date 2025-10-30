@@ -38,6 +38,7 @@
 		"list.inactiveSelectionBackground": "#20262c",
 		"list.hoverBackground": "#242a30",
 		"list.focusBackground": "#242a30",
+    "focusBorder":"#007fd400",
 		"statusBar.background": "#1e242a",
 		"statusBar.foreground": "#b0b0b0",
 		"statusBar.noFolderBackground": "#1e242a",
